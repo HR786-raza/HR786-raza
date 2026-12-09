@@ -1,7 +1,7 @@
 <div align="center">
 
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=hr786-raza"><img src="https://www.gitskins.com/api/section/hero?username=hr786-raza&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F207355561%3Fu%3D799d16e8d27ae95341c0b271b3680066471fc43c%26v%3D4" alt="hr786-raza hero visual" /></a>
+  <a href="[https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=hr786-raza\\](https://github.com/HR786-raza)"><img src="https://www.gitskins.com/api/section/hero?username=hr786-raza&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F207355561%3Fu%3D799d16e8d27ae95341c0b271b3680066471fc43c%26v%3D4" alt="hr786-raza hero visual" /></a>
 </p>
 
 <p><b>Full Stack Web Developer | Data Science Enthusiast</b></p>
