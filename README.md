@@ -1,19 +1,27 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&section=header&text=Hassan%20Raza&fontSize=58&fontColor=ffffff&color=0:0d0d0d,50:5c0f1a,100:c1121f&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Web%20Developer%20%7C%20Data%20Science%20Enthusiast&descSize=18&descAlignY=60" alt="Hassan Raza header" />
+
 <div align="center">
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=hr786-raza"><img src="https://www.gitskins.com/api/section/hero?username=hr786-raza&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F207355561%3Fu%3D799d16e8d27ae95341c0b271b3680066471fc43c%26v%3D4" alt="hr786-raza hero visual" /></a>
-</p>
-
-<h3>Full Stack Web Developer &nbsp;|&nbsp; Data Science Enthusiast</h3>
+<a href="https://github.com/HR786-raza">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF4D5A&center=true&vCenter=true&width=720&height=45&lines=Full+Stack+Web+Developer;Data+Science+%26+Machine+Learning+Enthusiast;React+%7C+Node.js+%7C+Python+%7C+Scikit-learn;Open+to+internships+%26+entry-level+roles" alt="Typing animation" />
+</a>
 
 <p>
   <img src="https://img.shields.io/badge/CGPA-3.92%2F4.0-brightgreen?style=for-the-badge" alt="CGPA 3.92" />
   <img src="https://img.shields.io/badge/Internships-6-blue?style=for-the-badge" alt="6 internships" />
   <img src="https://img.shields.io/badge/Projects-10%2B-orange?style=for-the-badge" alt="10+ projects" />
-  <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Entry--level-success?style=for-the-badge" alt="Open to work" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-success?style=for-the-badge" alt="Open to work" />
+</p>
+
+<p>
+  <a href="mailto:hassanraza135426@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/hassan-raza-29913b405/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/HR786-raza"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 </div>
+
+<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,50:c1121f,100:0d0d0d&height=2" alt="" />
 
 ## 👋 About
 
@@ -25,48 +33,35 @@ I build full-stack apps with **React.js, Node.js, Express.js and REST APIs**, an
 - 🎯 Looking for **internship or entry-level roles** in Web Development or Data Science
 - 🌱 Always learning, open to collaboration
 
+<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,50:c1121f,100:0d0d0d&height=2" alt="" />
+
 ## 🛠️ Core toolkit
 
-**Languages**
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+**Languages & Frontend**
 
-**Frontend**
-
-![React](https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Chakra UI](https://img.shields.io/badge/Chakra_UI-319795?style=for-the-badge&logo=chakraui&logoColor=white)
-![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=for-the-badge)
+<img src="https://skillicons.dev/icons?i=python,js,html,css,react&theme=dark" alt="Languages and frontend" />
 
 **Backend & Databases**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT_Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postman&theme=dark" alt="Backend and databases" />
 
 **Data Science & ML**
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF?style=for-the-badge)
+<img src="https://skillicons.dev/icons?i=pandas,numpy,sklearn,flask&theme=dark" alt="Data science and ML" />
 
 **Tools**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Tools" />
+
+<sub>Also: Chakra UI · Recharts · Streamlit · Plotly · Matplotlib · Seaborn · JWT Authentication</sub>
+
+</div>
 
 **Concepts:** Machine Learning · NLP · Regression · Classification · Clustering · Time Series · Feature Engineering · EDA · Predictive Analytics · Model Evaluation · OOP · Data Structures & Algorithms · REST APIs
+
+<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,50:c1121f,100:0d0d0d&height=2" alt="" />
 
 ## 💼 Experience
 
@@ -79,9 +74,13 @@ I build full-stack apps with **React.js, Node.js, Express.js and REST APIs**, an
 | Full Stack Development Intern | **CodePulse** | Jun 2025 – Dec 2025 | React frontends and Node/Express backends with JWT auth across 3+ team projects; React ↔ Express ↔ MySQL CRUD pipelines |
 | Frontend Development Intern | **DevelopersHub Corporation** | Jun 2025 – Jul 2025 | Responsive, cross-browser websites with HTML5, CSS3, JavaScript and React across 3+ team projects; peer code reviews |
 
+<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,50:c1121f,100:0d0d0d&height=2" alt="" />
+
 ## 🚀 Selected work
 
-### 🤖 Machine Learning
+<details open>
+<summary><b>🤖 Machine Learning</b></summary>
+<br />
 
 | Project | Stack | Highlights |
 | --- | --- | --- |
@@ -90,7 +89,11 @@ I build full-stack apps with **React.js, Node.js, Express.js and REST APIs**, an
 | **S&P 500 Stock Price Prediction** | Python, Gradient Boosting, Time Series | 2.94M+ records, 17 technical indicators, chronological validation, feature importance, RMSE and directional accuracy |
 | **Iris Flower Classification** | Python, Scikit-learn, Flask | 5-fold cross-validation and hyperparameter tuning across 6 algorithms |
 
-### 🌐 Web Development
+</details>
+
+<details open>
+<summary><b>🌐 Web Development</b></summary>
+<br />
 
 | Project | Stack | Highlights |
 | --- | --- | --- |
@@ -99,19 +102,17 @@ I build full-stack apps with **React.js, Node.js, Express.js and REST APIs**, an
 | **Expense Tracker Dashboard** | Node.js, Express, MySQL, JWT | Secure auth, full CRUD and a clean REST API |
 | **Personal Portfolio** | React.js, Chakra UI v3 | Responsive dark-themed portfolio with cross-browser support |
 
+</details>
+
+<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,50:c1121f,100:0d0d0d&height=2" alt="" />
+
 ## 🎓 Education & certifications
 
 - **BS Computer Science**, NFC Institute of Engineering and Technology (NFC-IET), Multan, expected May 2027, CGPA 3.92 / 4.0
 - **Intermediate (Sciences)**, Superior Group of Colleges, Mian Channu, 2023, 923 / 1100
 - **Certifications:** Accenture Software Engineering · Deloitte Technology · HP LIFE AI · Simplilearn Full-Stack Development · Microsoft Excel · DevelopersHub and CodePulse internship certificates
 
-## 🤝 Let's connect
-
-<p align="center">
-  <a href="mailto:hassanraza135426@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/hassan-raza-29913b405/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/HR786-raza"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
+<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,50:c1121f,100:0d0d0d&height=2" alt="" />
 
 ## 📈 Activity
 
@@ -119,4 +120,6 @@ I build full-stack apps with **React.js, Node.js, Express.js and REST APIs**, an
   <img src="https://www.gitskins.com/api/section/heatmap?username=hr786-raza&theme=satan" alt="hr786-raza contribution activity" />
 </p>
 
-<p align="center"><sub>Hassan Raza · <a href="https://www.gitskins.com/readme-generator?template=community-recruiter-ready-danv">Recruiter-ready</a> template by <a href="https://www.gitskins.com/creators/itzz-shantanu">@itzz-shantanu</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=recruiter">Recruiter-ready</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=hr786-raza">GitSkins</a></sub></p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:0d0d0d,50:5c0f1a,100:c1121f" alt="Footer wave" />
+
+<p align="center"><sub>Hassan Raza · <a href="https://www.gitskins.com/readme-generator?template=community-recruiter-ready-danv">Recruiter-ready</a> template by <a href="https://www.gitskins.com/creators/itzz-shantanu">@itzz-shantanu</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=recruiter">Recruiter-ready</a> by GitSkins · heatmap by <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=hr786-raza">GitSkins</a></sub></p>
