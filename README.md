@@ -126,4 +126,4 @@ English (Professional Working Proficiency) · Urdu (Native)
   <img src="https://www.gitskins.com/api/section/heatmap?username=hr786-raza&theme=satan" alt="hr786-raza contribution activity" />
 </p>
 
-<p align="center"><sub>Hassan Raza · <a href="https://www.gitskins.com/readme-generator?template=community-recruiter-ready-danv">Recruiter-ready</a> template by <a href="https://www.gitskins.com/creators/itzz-shantanu">@itzz-shantanu</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=recruiter">Recruiter-ready</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=hr786-raza">GitSkins</a></sub></p>
+<p align="center"><sub>Hassan Raza</sub></p>
